@@ -135,7 +135,7 @@ footer{background:var(--fundo) center/100% 100%;padding:90px 8% 140px}
 .grupo h1.firma,footer strong.firma{width:min(73vw,408px,57vh);height:auto;aspect-ratio:880/230;background:center/contain no-repeat url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4ODAgMjMwIj48cGF0aCBkPSJNMzcgNjIgUTY1IDQ2IDYzIDc2IFE2MCAxMjggNDQgMjA1IEM4NiAxNTggMTU3IDYyIDE4MiA0OSBNMTg0IDEzNSBDMTc0IDEyMyAxMjkgMTY0IDE0NCAxNjkgQzE1NSAxNzQgMTgxIDE0OCAxOTQgMTM1IEMxNzcgMTU0IDE3NiAyMDAgMjU2IDEzOCBDMjk0IDExMyAzODQgMTEgMzU0IDIwIEMzMzUgMjYgMjUxIDEyNiAyNTEgMTYwIEMyNTAgMTg2IDI5MCAxNjYgMzI3IDEzOCBDMzUxIDE0NiAzNzEgMTA5IDM0NCAxMjIgQzMyMSAxMzQgMzEwIDE3MiAzNTYgMTYwIFEzNzkgMTU0IDQxMiAxMjkgTDQxOCAxMjAgTDM5NCAxNTcgQzQyMyAxMzQgNDU4IDEwMyA0NDUgMTQ0IEM0MzkgMTczIDQ5NCAxMzcgNTE3IDExOCBDNTQ5IDk0IDU5MSAzNCA1NjMgNTcgQzUzNCA4NCA0NjMgMTgzIDUzMSAxNTggQzU1MCAxNTAgNTc1IDEzMiA1ODcgMTE5IEM1NTkgMTUwIDU2MCAxODEgNjQ1IDEyMyBMNjUzIDExNCBMNjI4IDE1MiBDNjUwIDEzMiA2OTIgMTAwIDY4MyAxMzAgQzY3MCAxNjggNzIwIDE0MCA3NDUgMTI0IE01MDMgOTYgUTUzNSA5MSA1NzggOTEgTTU5NSAxMDQgTDU5OSAxMDAgTTc3NCAxMTYgQzc2NSAxMDAgNzIwIDEzOCA3MzUgMTQ4IEM3NDYgMTU0IDc3NSAxMjUgNzg0IDExNSBDNzYyIDE0NCA3ODQgMTc1IDg0NCAxMjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzU0MjQ2MyIgc3Ryb2tlLXdpZHRoPSI3LjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==);text-indent:-9999px;white-space:nowrap;overflow:hidden;margin:2.5vh auto;text-shadow:none;filter:drop-shadow(0 1px 0 #fff9)}
 footer strong.firma{width:min(62vw,285px);margin:18px auto}
 @media(forced-colors:active){.grupo h1.firma,footer strong.firma{text-indent:0;aspect-ratio:auto;background:none}}
-</style>
+.despedida{max-width:16em;margin:0 auto;text-wrap:balance;font-size:clamp(23px,6.3vw,29px);line-height:1.22}#endereco{text-wrap:balance}</style>
 
 </head>
 <body>
@@ -201,7 +201,7 @@ footer strong.firma{width:min(62vw,285px);margin:18px auto}
 <footer><svg class="coroa" viewBox="0 0 120 65" aria-hidden="true" stroke="currentColor" fill="none" stroke-width="1.45" stroke-linejoin="round">
 <path d="M21 49 Q18 34 7 21 Q37 52 30 16 Q48 50 60 9 Q72 50 90 16 Q83 52 113 21 Q102 34 99 49 Q60 43 21 49Z M22 54 Q60 48 98 54 M23 59 Q60 53 97 59"/>
 <path d="M60 23 65 33 60 42 55 33Z M21 35 30 43 34 35 M99 35 90 43 86 35"/>
-<g fill="currentColor"><circle cx="6" cy="19" r="2"/><circle cx="30" cy="13" r="2"/><circle cx="90" cy="13" r="2"/><circle cx="114" cy="19" r="2"/><path d="M60 1 63 6 60 11 57 6Z"/></g></svg>Com carinho,<strong data-nome></strong><button class="link" id="rever">Rever abertura</button><small id="marca"></small></footer>
+<g fill="currentColor"><circle cx="6" cy="19" r="2"/><circle cx="30" cy="13" r="2"/><circle cx="90" cy="13" r="2"/><circle cx="114" cy="19" r="2"/><path d="M60 1 63 6 60 11 57 6Z"/></g></svg><p class="despedida">Conto com sua presença nesse dia especial!</p><strong data-nome></strong><button class="link" id="rever">Rever abertura</button><small id="marca"></small></footer>
 </main>
 <audio id="som" loop preload="none"></audio><button id="audio" hidden>Ativar som</button>
 <noscript>Ative o JavaScript para visualizar o convite.</noscript>
@@ -211,9 +211,9 @@ window.convite = {
   data: "2027-09-18T19:30:00-03:00", // ano-mês-dia, hora e deslocamento UTC
   fuso: "America/Sao_Paulo",
   duracaoHoras: 5,
-  frase: "Quero guardar na memória cada abraço, cada risada e cada música dessa noite. Vem celebrar meus 15 anos comigo?",
-  local: "Jardim das Acácias",
-  endereco: "Alameda das Flores, 150 • Lagoa Santa, MG",
+  frase: "Quero guardar na memória cada abraço, cada risada e cada música dessa noite. Vem celebrar meus 15 anos comigo!",
+  local: "Legrand Eventos",
+  endereco: "Av. das Árvores, 274, Vila Jardim Presidente • Lagoa Santa, MG",
   mapa: "", // link do local. Vazio usa a busca por endereço no Google Maps.
   traje: "Esporte fino",
   orientacao: "Escolha algo que te deixe à vontade para dançar. O lilás e o lavanda ficam reservados para a debutante.",
@@ -271,7 +271,8 @@ $('salvar').onclick=()=>{
 };
 const fone=cfg.whatsapp.replace(/\D/g,'');
 const ativo=/^[1-9]\d{9,14}$/.test(fone);
-$('aviso').textContent=ativo?'A conversa será aberta no WhatsApp. Envie a mensagem para concluir.':'Modelo de demonstração. Use dados fictícios. Nenhuma resposta será enviada ou gravada.';
+$('aviso').textContent=ativo?'A conversa será aberta no WhatsApp. Envie a mensagem para concluir.':'';
+$('aviso').hidden=!ativo;
 if(ativo)$('enviar').textContent='Continuar no WhatsApp';
 const form=document.querySelector('form');
 form.oninput=()=>$('resultado').hidden=true;
@@ -280,7 +281,7 @@ form.onsubmit=e=>{
   const mensagem=['15 anos de '+cfg.nome,'Nome: '+$('nome').value.trim(),
     form.elements.resposta.value==='sim'?'Vou sim!':'Não poderei ir.',$('recado').value.trim()].filter(Boolean).join('\n');
   if(ativo){window.location.href='https://wa.me/'+fone+'?text='+encodeURIComponent(mensagem);return}
-  $('resultado').textContent='Prévia da mensagem\n\n'+mensagem+'\n\nDemonstração • nada foi enviado.';
+  $('resultado').textContent='Prévia da mensagem\n\n'+mensagem+'\n\nMensagem não enviada.';
   $('resultado').hidden=false;$('resultado').scrollIntoView({block:'nearest'});
 };
 const capa=$('capa'),main=document.querySelector('main'),som=$('som');
