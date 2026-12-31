@@ -131,6 +131,10 @@ footer{background:var(--fundo) center/100% 100%;padding:90px 8% 140px}
 @media(max-height:610px){.hero:before{inset:5% 4%}.hero:after{inset:6% 5%}.grupo{transform:none}}
 @media(max-height:450px){.toque{width:min(64vw,52vh)}}
 
+
+.grupo h1.firma,footer strong.firma{width:min(73vw,408px,57vh);height:auto;aspect-ratio:880/230;background:center/contain no-repeat url(data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA4ODAgMjMwIj48cGF0aCBkPSJNMzcgNjIgUTY1IDQ2IDYzIDc2IFE2MCAxMjggNDQgMjA1IEM4NiAxNTggMTU3IDYyIDE4MiA0OSBNMTg0IDEzNSBDMTc0IDEyMyAxMjkgMTY0IDE0NCAxNjkgQzE1NSAxNzQgMTgxIDE0OCAxOTQgMTM1IEMxNzcgMTU0IDE3NiAyMDAgMjU2IDEzOCBDMjk0IDExMyAzODQgMTEgMzU0IDIwIEMzMzUgMjYgMjUxIDEyNiAyNTEgMTYwIEMyNTAgMTg2IDI5MCAxNjYgMzI3IDEzOCBDMzUxIDE0NiAzNzEgMTA5IDM0NCAxMjIgQzMyMSAxMzQgMzEwIDE3MiAzNTYgMTYwIFEzNzkgMTU0IDQxMiAxMjkgTDQxOCAxMjAgTDM5NCAxNTcgQzQyMyAxMzQgNDU4IDEwMyA0NDUgMTQ0IEM0MzkgMTczIDQ5NCAxMzcgNTE3IDExOCBDNTQ5IDk0IDU5MSAzNCA1NjMgNTcgQzUzNCA4NCA0NjMgMTgzIDUzMSAxNTggQzU1MCAxNTAgNTc1IDEzMiA1ODcgMTE5IEM1NTkgMTUwIDU2MCAxODEgNjQ1IDEyMyBMNjUzIDExNCBMNjI4IDE1MiBDNjUwIDEzMiA2OTIgMTAwIDY4MyAxMzAgQzY3MCAxNjggNzIwIDE0MCA3NDUgMTI0IE01MDMgOTYgUTUzNSA5MSA1NzggOTEgTTU5NSAxMDQgTDU5OSAxMDAgTTc3NCAxMTYgQzc2NSAxMDAgNzIwIDEzOCA3MzUgMTQ4IEM3NDYgMTU0IDc3NSAxMjUgNzg0IDExNSBDNzYyIDE0NCA3ODQgMTc1IDg0NCAxMjEiIGZpbGw9Im5vbmUiIHN0cm9rZT0iIzU0MjQ2MyIgc3Ryb2tlLXdpZHRoPSI3LjYiIHN0cm9rZS1saW5lam9pbj0icm91bmQiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPjwvc3ZnPg==);text-indent:-9999px;white-space:nowrap;overflow:hidden;margin:2.5vh auto;text-shadow:none;filter:drop-shadow(0 1px 0 #fff9)}
+footer strong.firma{width:min(62vw,285px);margin:18px auto}
+@media(forced-colors:active){.grupo h1.firma,footer strong.firma{text-indent:0;aspect-ratio:auto;background:none}}
 </style>
 
 </head>
@@ -229,6 +233,7 @@ const data=op=>inicio.toLocaleString('pt-BR',{timeZone:cfg.fuso,...op});
 document.title=cfg.nome+' • 15 anos';
 if(cfg.fundo)document.documentElement.style.setProperty('--fundo','url('+JSON.stringify(cfg.fundo)+')');
 document.querySelectorAll('[data-nome]').forEach(el=>el.textContent=cfg.nome);
+if(cfg.nome==='Valentina') document.querySelectorAll('h1[data-nome],footer strong[data-nome]').forEach(el=>el.classList.add('firma'));
 for(const id of ['frase','local','endereco','traje','orientacao','marca']) $(id).textContent=cfg[id];
 $('data').textContent=data({day:'2-digit',month:'2-digit',year:'numeric'}).replaceAll('/',' . ');
 $('dia').textContent=data({weekday:'long'});
